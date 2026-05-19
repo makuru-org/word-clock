@@ -1,0 +1,215 @@
+(footprint "CP_Wurth_WCAP-PHSE-L7.3W4.3H1.9"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Aluminum Polymer Capacitors Super low ESR, body 7.3x4.3x1.9mm, https://www.we-online.com/en/components/products/WCAP-PHSE#/articles/WCAP-PHSE")
+	(tags "SMT")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c1e16576-5d52-47bd-8858-96f156add569")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_Wurth_WCAP-PHSE-L7.3W4.3H1.9"
+		(at 0 3.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5025cb60-fe53-44fc-a6ad-044a406d9513")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe7376bf-d0a0-4917-8c22-8931f587380e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c9eb50a-5fea-48ac-a797-bc8dd0868fcd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.275 -1.75)
+		(end -4.275 -2.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1f30a76-1fd7-41f7-a915-53280a7435b1")
+	)
+	(fp_line
+		(start -4.025 -2)
+		(end -4.525 -2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef24d39f-a3f0-4c5b-9975-1766d9691c2c")
+	)
+	(fp_line
+		(start -3.76 -2.26)
+		(end -3.76 -1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7bba1b78-5185-478a-917f-92686d9ee375")
+	)
+	(fp_line
+		(start -3.76 -2.26)
+		(end 3.76 -2.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2a5ac3f-7f67-4310-b013-bf4b330358f2")
+	)
+	(fp_line
+		(start -3.76 2.26)
+		(end -3.76 1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c354abb-b323-438c-90b9-8ab463d05b91")
+	)
+	(fp_line
+		(start -3.76 2.26)
+		(end 3.76 2.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5818701c-a117-4d52-8fd3-3cb23a6b664b")
+	)
+	(fp_line
+		(start 3.76 -2.26)
+		(end 3.76 -1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0bfd45a7-9084-4524-9a97-ca4d79946ab5")
+	)
+	(fp_line
+		(start 3.76 2.26)
+		(end 3.76 1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5b3bb460-15d0-448d-be7c-a2163425b76f")
+	)
+	(fp_rect
+		(start -4.65 -2.4)
+		(end 4.65 2.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "68016cc3-18bb-4658-ab68-f109b8ecd11c")
+	)
+	(fp_line
+		(start -2.825 -1.15)
+		(end -2.825 -1.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "06965fc0-5249-4fcb-a4ad-0cfd3ea087f5")
+	)
+	(fp_line
+		(start -2.575 -1.4)
+		(end -3.075 -1.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "bd1d13cd-8ae7-4275-b0be-32eae173c6ed")
+	)
+	(fp_rect
+		(start -3.65 -2.15)
+		(end 3.65 2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7651b384-dfbe-4572-849e-dbb9e49e62b7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1ad55e5d-3a54-42c9-8895-c55227aea1f8")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.2 0)
+		(size 2.4 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "269922a2-3cd5-4ff9-91b7-a45a7de6eb84")
+	)
+	(pad "2" smd rect
+		(at 3.2 0)
+		(size 2.4 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3e1d4163-3470-440f-b6c0-27d5451cced3")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/components/capacitors/WE_WCAP-PHSE/3dmodels/Capacitor_SMD_Wurth.3dshapes/CP_Wurth_WCAP-PHSE-L7.3W4.3H1.9.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

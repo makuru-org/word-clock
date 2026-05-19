@@ -1,0 +1,135 @@
+(footprint "C_Wurth_WCAP-CSRF-0402"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MLCCS High Frequency , body 1x0.5x0.5mm, https://www.we-online.com/en/components/products/WCAP-CSRF#/articles/WCAP-CSRF-0402")
+	(tags "SMT")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fca29b7b-9e6f-4995-8c42-bb27db5c8cf6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Wurth_WCAP-CSRF-0402"
+		(at 0 1.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43f78e11-853b-4e9b-afdb-84f06e3b7a6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84793fa2-080f-4426-97b7-6b99fd80922d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6c8ddf3-ccc7-4960-a901-43a5823b573e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.5 -0.51)
+		(end 0.5 -0.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e77be6b1-bbab-4f41-be81-100b1a1380a1")
+	)
+	(fp_line
+		(start -0.5 0.51)
+		(end 0.5 0.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ba4092fb-b83d-4ebd-b92d-ba4f3f2dddfd")
+	)
+	(fp_rect
+		(start -0.9 -0.4)
+		(end 0.9 0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0d69857c-dd19-40fc-b5d6-53b16cf4d7de")
+	)
+	(fp_rect
+		(start -0.5 -0.25)
+		(end 0.5 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9a5ee33c-c698-470f-b7e4-4bb36c3651b6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1703bc93-6ed2-4426-8620-1c84a57e17f1")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.5 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "10c3a761-9f30-490e-b330-964590767cf4")
+	)
+	(pad "2" smd rect
+		(at 0.5 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e4277c40-6e8b-4469-83ba-e2144c8f8a89")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/components/capacitors/WE_WCAP-CSRF/3dmodels/Capacitor_SMD_Wurth.3dshapes/C_Wurth_WCAP-CSRF-0402.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

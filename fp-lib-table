@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "capacitors_ext") (type "Table") (uri "${KIPRJMOD}/components/capacitors/fp-lib-table") (options "") (descr ""))
+	(lib (name "inductors_ext") (type "Table") (uri "${KIPRJMOD}/components/inductors/fp-lib-table") (options "") (descr ""))
+	(lib (name "resistors_ext") (type "Table") (uri "${KIPRJMOD}/components/resistors/fp-lib-table") (options "") (descr ""))
+)

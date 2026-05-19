@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "resistors_ext") (type "Table") (uri "${KIPRJMOD}/components/resistors/sym-lib-table") (options "") (descr ""))
+	(lib (name "inductors_ext") (type "Table") (uri "${KIPRJMOD}/components/inductors/sym-lib-table") (options "") (descr ""))
+	(lib (name "capacitors_ext") (type "Table") (uri "${KIPRJMOD}/components/capacitors/sym-lib-table") (options "") (descr ""))
+)
